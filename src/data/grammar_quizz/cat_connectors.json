@@ -20,8 +20,8 @@
       "hint": "però = mais"
     },
     {
-      "prompt": "___ parla català, ___ el seu company parla castellà. (l'un... l'autre / par contre)",
-      "answer": "Ell parla català, en canvi",
+      "prompt": "Ell parla català, ___ el seu company parla castellà. (par contre)",
+      "answer": "en canvi",
       "hint": "en canvi = par contre"
     },
     {

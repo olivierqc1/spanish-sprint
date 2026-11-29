@@ -23,8 +23,9 @@
       "answer": "Són"
     },
     {
-      "prompt": "Pourquoi 1h utilise 'és' et pas 'són' ?",
-      "answer": "Parce que 'una' est singulier — c'est le seul cas"
+      "prompt": "1 h → ___ la una.",
+      "answer": "és",
+      "hint": "una est singulier : c'est le seul cas avec És"
     },
     {
       "prompt": "Il est 2h15 → Són les dues ___.",

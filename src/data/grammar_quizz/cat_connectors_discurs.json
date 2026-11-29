@@ -55,8 +55,9 @@
       "answer": "Tot d'una"
     },
     {
-      "prompt": "___ vam visitar el museu, ___ vam dinar. (d'abord... ensuite)",
-      "answer": "Primer"
+      "prompt": "Primer vam visitar el museu, ___ vam dinar. (ensuite)",
+      "answer": "després",
+      "hint": "primer… després = d'abord… ensuite"
     },
     {
       "prompt": "Estava cansada; ___, es va quedar a casa. (donc)",

@@ -71,44 +71,54 @@
       "answer": "mans"
     },
     {
-      "prompt": "el/la gat → féminin",
-      "answer": "la gata"
+      "prompt": "gat → féminin",
+      "answer": "gata",
+      "hint": "-t → -ta"
     },
     {
-      "prompt": "el/la noi → féminin",
-      "answer": "la noia"
+      "prompt": "noi → féminin",
+      "answer": "noia",
+      "hint": "-i → -ia"
     },
     {
-      "prompt": "el/la professor → féminin",
-      "answer": "la professora"
+      "prompt": "professor → féminin",
+      "answer": "professora",
+      "hint": "-or → -ora"
     },
     {
-      "prompt": "el/la metge → féminin (même forme)",
-      "answer": "la metgessa"
+      "prompt": "metge → féminin",
+      "answer": "metgessa",
+      "hint": "certains métiers font -essa : metge → metgessa"
     },
     {
-      "prompt": "el/la estudiant → genre? (masculin)",
-      "answer": "el"
+      "prompt": "alumne → féminin",
+      "answer": "alumna",
+      "hint": "-e → -a"
     },
     {
-      "prompt": "dia → genre? (masculin, finit en -a)",
-      "answer": "masculí – el dia"
+      "prompt": "Article : ___ dia",
+      "answer": "el",
+      "hint": "dia est masculin malgré le -a"
     },
     {
-      "prompt": "mapa → genre?",
-      "answer": "masculí – el mapa"
+      "prompt": "Article : ___ mapa",
+      "answer": "el",
+      "hint": "mapa est masculin malgré le -a"
     },
     {
-      "prompt": "problema → genre?",
-      "answer": "masculí – el problema"
+      "prompt": "Article : ___ problema",
+      "answer": "el",
+      "hint": "les mots en -ma d'origine grecque sont masculins"
     },
     {
-      "prompt": "nit → genre?",
-      "answer": "femení – la nit"
+      "prompt": "Article : ___ nit",
+      "answer": "la",
+      "hint": "nit est féminin"
     },
     {
-      "prompt": "llum → genre?",
-      "answer": "femení – la llum"
+      "prompt": "Article : ___ llum",
+      "answer": "la",
+      "hint": "llum est féminin en catalan"
     },
     {
       "prompt": "país → pluriel",
