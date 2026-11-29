@@ -1816,6 +1816,8 @@ export const grammarPoints: GrammarPoint[] = [
     note: { fr: "Portrait en 4 étapes : physique, émotions (estar, tenir son), caractère, comparaisons. Avec dessins emoji.", en: "4-step portrait: looks, feelings, personality, comparisons. With emoji pictures." }, country: "all", jsonPath: "/data/grammar_quizz/cat_examen_retrat.json" },
   { id: "cat_examen_escenes", title: { fr: "Catalan — Examen : décrire une scène (emoji)", en: "Catalan — Exam: describing a scene (emoji)" }, level: "A2",
     note: { fr: "Lieu, météo, gens en train de faire (estar + gérondif), émotions, hypothèses. Avec dessins emoji.", en: "Place, weather, people doing things (estar + gerund), feelings, guesses. With emoji pictures." }, country: "all", jsonPath: "/data/grammar_quizz/cat_examen_escenes.json" },
+  { id: "cat_examen_temps_verbals", title: { fr: "Catalan — Examen blanc : tous les temps", en: "Catalan — Mock exam: all tenses" }, level: "A2",
+    note: { fr: "Présent, perifràstic, perfet, imperfet, plusquamperfet, futur, condicional, subjuntiu, imperatiu mélangés : choisis le temps grâce à l'indice.", en: "All tenses mixed: pick the tense from the time marker." }, country: "all", jsonPath: "/data/grammar_quizz/cat_examen_temps_verbals.json" },
 
   // Catalan A1-A2
   {

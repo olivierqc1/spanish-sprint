@@ -1,0 +1,329 @@
+{
+  "id": "cat_examen_temps_verbals",
+  "note": {
+    "fr": "📝 EXAMEN BLANC — TOUS LES TEMPS\n\nRegarde l'indice de temps dans la phrase pour choisir :\n- présent : cada dia, ara\n- passat perifràstic (vaig + infinitif) : ahir, la setmana passada, l'any passat\n- perfet (he + participe) : avui, aquest matí, aquesta setmana\n- imperfet (-ava, -ia) : habitudes et descriptions du passé (quan era petit)\n- plusquamperfet (havia + participe) : action avant une autre action passée (ja)\n- futur (-é, -às, -à) : demà, l'any que ve\n- condicional (-ia) : politesse, conseil, hypothèse\n- subjuntiu : après vull que, cal que, espero que, dubto que, et pour un ordre négatif\n- imperatiu : ordre positif (parla!, llegiu!)",
+    "en": "Mixed exam review: pick the tense from the time marker in each sentence."
+  },
+  "drills": [
+    {
+      "prompt": "Jo ___ el diari cada matí. (llegir)",
+      "answer": "llegeixo",
+      "hint": {
+        "fr": "llegir prend -eix- : llegeixo, llegeixes, llegeix, llegim, llegiu, llegeixen",
+        "en": "llegir prend -eix- : llegeixo, llegeixes, llegeix, llegim, llegiu, llegeixen"
+      }
+    },
+    {
+      "prompt": "Els cambrers ___ el sopar a les nou. (servir)",
+      "answer": "serveixen",
+      "hint": {
+        "fr": "servir prend -eix- sauf nosaltres/vosaltres : servim, serviu",
+        "en": "servir prend -eix- sauf nosaltres/vosaltres : servim, serviu"
+      }
+    },
+    {
+      "prompt": "Nosaltres ___ el cafè després de dinar. (servir)",
+      "answer": "servim",
+      "hint": {
+        "fr": "pas de -eix- avec nosaltres et vosaltres",
+        "en": "pas de -eix- avec nosaltres et vosaltres"
+      }
+    },
+    {
+      "prompt": "Ella ___ la finestra. (obrir)",
+      "answer": "obre",
+      "hint": {
+        "fr": "obrir se conjugue comme dormir, sans -eix-",
+        "en": "obrir se conjugue comme dormir, sans -eix-"
+      }
+    },
+    {
+      "prompt": "Vosaltres ___ de casa molt tard. (sortir)",
+      "answer": "sortiu",
+      "hint": {
+        "fr": "sortir : surto, surts, surt, sortim, sortiu, surten",
+        "en": "sortir : surto, surts, surt, sortim, sortiu, surten"
+      }
+    },
+    {
+      "prompt": "Jo ___ dos germans. (tenir)",
+      "answer": "tinc",
+      "hint": {
+        "fr": "irrégulier : tinc, tens, té, tenim, teniu, tenen",
+        "en": "irrégulier : tinc, tens, té, tenim, teniu, tenen"
+      }
+    },
+    {
+      "prompt": "Jo ___ un correu a la meva cap. (escriure)",
+      "answer": "escric",
+      "hint": {
+        "fr": "irrégulier : escric, escrius, escriu, escrivim, escriviu, escriuen",
+        "en": "irrégulier : escric, escrius, escriu, escrivim, escriviu, escriuen"
+      }
+    },
+    {
+      "prompt": "Ara jo ___ a casa. (anar-se'n)",
+      "answer": "me'n vaig",
+      "hint": {
+        "fr": "me'n vaig, te'n vas, se'n va, ens n'anem, us n'aneu, se'n van",
+        "en": "me'n vaig, te'n vas, se'n va, ens n'anem, us n'aneu, se'n van"
+      }
+    },
+    {
+      "prompt": "Ahir ___ pomes al mercat. (jo, comprar)",
+      "answer": "vaig comprar",
+      "hint": {
+        "fr": "passé terminé : vaig, vas, va, vam, vau, van + infinitif",
+        "en": "passé terminé : vaig, vas, va, vam, vau, van + infinitif"
+      }
+    },
+    {
+      "prompt": "La setmana passada ___ al cinema. (nosaltres, anar)",
+      "answer": "vam anar",
+      "hint": {
+        "fr": "nosaltres → vam",
+        "en": "nosaltres → vam"
+      }
+    },
+    {
+      "prompt": "L'any passat ___ a Girona. (ells, viure)",
+      "answer": "van viure",
+      "hint": {
+        "fr": "ells → van",
+        "en": "ells → van"
+      }
+    },
+    {
+      "prompt": "Ahir ___ a les vuit. (jo, llevar-se)",
+      "answer": "em vaig llevar",
+      "hint": {
+        "fr": "le pronom va devant : em vaig llevar",
+        "en": "le pronom va devant : em vaig llevar"
+      }
+    },
+    {
+      "prompt": "Abans-d'ahir ___ en un restaurant. (vosaltres, dinar)",
+      "answer": "vau dinar",
+      "hint": {
+        "fr": "vosaltres → vau",
+        "en": "vosaltres → vau"
+      }
+    },
+    {
+      "prompt": "Aquest matí ___ molt d'hora de casa. (jo, sortir)",
+      "answer": "he sortit",
+      "hint": {
+        "fr": "aquest matí = lien avec aujourd'hui → he + participe",
+        "en": "aquest matí = lien avec aujourd'hui → he + participe"
+      }
+    },
+    {
+      "prompt": "Aquesta setmana ___ les claus dues vegades. (ells, perdre)",
+      "answer": "han perdut",
+      "hint": {
+        "fr": "perdre → perdut",
+        "en": "perdre → perdut"
+      }
+    },
+    {
+      "prompt": "Aquest any ___ molt. (tu, aprendre)",
+      "answer": "has après",
+      "hint": {
+        "fr": "aprendre → après",
+        "en": "aprendre → après"
+      }
+    },
+    {
+      "prompt": "Qui ___ la taula? (moure)",
+      "answer": "ha mogut",
+      "hint": {
+        "fr": "moure → mogut",
+        "en": "moure → mogut"
+      }
+    },
+    {
+      "prompt": "Aquesta tarda ___ massa cafè. (ella, beure)",
+      "answer": "ha begut",
+      "hint": {
+        "fr": "beure → begut",
+        "en": "beure → begut"
+      }
+    },
+    {
+      "prompt": "Quan era petit, ___ a hoquei cada dia. (jo, jugar)",
+      "answer": "jugava",
+      "hint": {
+        "fr": "habitude passée : -ava",
+        "en": "habitude passée : -ava"
+      }
+    },
+    {
+      "prompt": "Abans ___ al Quebec. (nosaltres, viure)",
+      "answer": "vivíem",
+      "hint": {
+        "fr": "viure → vivia, vivíem (accent)",
+        "en": "viure → vivia, vivíem (accent)"
+      }
+    },
+    {
+      "prompt": "La meva primera mestra ___ alta i morena. (ser)",
+      "answer": "era",
+      "hint": {
+        "fr": "ser → era",
+        "en": "ser → era"
+      }
+    },
+    {
+      "prompt": "La meva primera mestra ___ ulleres. (portar)",
+      "answer": "portava",
+      "hint": {
+        "fr": "description dans le passé : imparfait",
+        "en": "description dans le passé : imparfait"
+      }
+    },
+    {
+      "prompt": "De petit, el meu germà sempre ___ mentides. (dir)",
+      "answer": "deia",
+      "hint": {
+        "fr": "dir → deia",
+        "en": "dir → deia"
+      }
+    },
+    {
+      "prompt": "Quan vaig arribar a casa, ja ___. (tu, dinar)",
+      "answer": "havies dinat",
+      "hint": {
+        "fr": "action avant une autre action passée : havia + participe",
+        "en": "action avant une autre action passée : havia + participe"
+      }
+    },
+    {
+      "prompt": "Quan vaig arribar a l'estació, el tren ja ___. (sortir)",
+      "answer": "havia sortit",
+      "hint": {
+        "fr": "havia, havies, havia, havíem, havíeu, havien",
+        "en": "havia, havies, havia, havíem, havíeu, havien"
+      }
+    },
+    {
+      "prompt": "Quan van trucar, nosaltres ja ___. (sopar)",
+      "answer": "havíem sopat",
+      "hint": {
+        "fr": "havíem avec accent",
+        "en": "havíem avec accent"
+      }
+    },
+    {
+      "prompt": "L'any que ve ___ al gimnàs cada dia. (jo, anar)",
+      "answer": "aniré",
+      "hint": {
+        "fr": "anar → aniré",
+        "en": "anar → aniré"
+      }
+    },
+    {
+      "prompt": "La setmana que ve ___ una festa. (nosaltres, fer)",
+      "answer": "farem",
+      "hint": {
+        "fr": "fer → farem",
+        "en": "fer → farem"
+      }
+    },
+    {
+      "prompt": "D'aquí uns dies ___ a Barcelona. (ells, venir)",
+      "answer": "vindran",
+      "hint": {
+        "fr": "venir → vindran",
+        "en": "venir → vindran"
+      }
+    },
+    {
+      "prompt": "Aviat ___ més temps lliure. (tu, tenir)",
+      "answer": "tindràs",
+      "hint": {
+        "fr": "tenir → tindràs",
+        "en": "tenir → tindràs"
+      }
+    },
+    {
+      "prompt": "T'___ venir al cinema? (agradar)",
+      "answer": "agradaria",
+      "hint": {
+        "fr": "politesse : condicionnel",
+        "en": "politesse : condicionnel"
+      }
+    },
+    {
+      "prompt": "Perdoni, ___ dir-me on és el metro? (vostè, saber)",
+      "answer": "sabria",
+      "hint": {
+        "fr": "saber → sabria",
+        "en": "saber → sabria"
+      }
+    },
+    {
+      "prompt": "Què ___ vosaltres en el meu lloc? (fer)",
+      "answer": "faríeu",
+      "hint": {
+        "fr": "fer → faríeu",
+        "en": "fer → faríeu"
+      }
+    },
+    {
+      "prompt": "En el teu lloc, jo ___ més. (dormir)",
+      "answer": "dormiria",
+      "hint": {
+        "fr": "conseil : condicionnel",
+        "en": "conseil : condicionnel"
+      }
+    },
+    {
+      "prompt": "Vull que ___ puntual. (tu, arribar)",
+      "answer": "arribis",
+      "hint": {
+        "fr": "vull que + subjonctif : parli, parlis, parli…",
+        "en": "vull que + subjonctif : parli, parlis, parli…"
+      }
+    },
+    {
+      "prompt": "Dubto que ell ___ a la festa. (venir)",
+      "answer": "vingui",
+      "hint": {
+        "fr": "venir → vingui",
+        "en": "venir → vingui"
+      }
+    },
+    {
+      "prompt": "Espero que ___ bé. (vosaltres, estar)",
+      "answer": "estigueu",
+      "hint": {
+        "fr": "estar → estigui, estigueu",
+        "en": "estar → estigui, estigueu"
+      }
+    },
+    {
+      "prompt": "Cal que ___ la resposta. (tu, saber)",
+      "answer": "sàpigues",
+      "hint": {
+        "fr": "saber → sàpiga, sàpigues",
+        "en": "saber → sàpiga, sàpigues"
+      }
+    },
+    {
+      "prompt": "___ aquest text! (tu, llegir)",
+      "answer": "llegeix",
+      "hint": {
+        "fr": "ordre avec tu = forme de « ell » au présent",
+        "en": "ordre avec tu = forme de « ell » au présent"
+      }
+    },
+    {
+      "prompt": "No ___ tant! (vosaltres, cridar)",
+      "answer": "crideu",
+      "hint": {
+        "fr": "ordre négatif = no + subjonctif",
+        "en": "ordre négatif = no + subjonctif"
+      }
+    }
+  ]
+}
