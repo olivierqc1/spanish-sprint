@@ -73,8 +73,9 @@ export default function GrammairePage() {
     en: { ALL: '🌍 All countries', spain: '🇪🇸 Spain', mexico: '🇲🇽 Mexico', argentina: '🇦🇷 Argentina', colombia: '🇨🇴 Colombia', peru: '🇵🇪 Peru', chile: '🇨🇱 Chile', cuba: '🇨🇺 Cuba', venezuela: '🇻🇪 Venezuela' },
   };
 
-  const actualLevel: 'A1' | 'A2' | 'B1' =
-    level === 'A1' || level === 'A2' || level === 'B1' ? level : 'A1';
+  // « Tous niveaux » (ALL) ne filtre plus rien (avant : forcé à A1).
+  const actualLevel: 'A1' | 'A2' | 'B1' | 'ALL' =
+    level === 'A1' || level === 'A2' || level === 'B1' ? level : 'ALL';
 
   // Dédoublonnage (grammar.ts a des ids enregistrés plusieurs fois)
   // PUIS filtre par langue.
