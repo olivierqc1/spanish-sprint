@@ -33,6 +33,44 @@ type Props = {
   quizId?: string;
 };
 
+
+// Cache la réponse dans l'indice : l'indice dit quel cas / quelle règle, pas la réponse.
+// Comparaison sans accents ni majuscules ; on remplace dans le texte d'origine.
+function maskHint(hint: string, answer: string, prompt = ''): string {
+  if (!hint || !answer) return hint;
+  const base = (c: string) => c.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[\u2019`´]/g, "'");
+  let norm = '';
+  const map: number[] = [];
+  for (let i = 0; i < hint.length; i++) {
+    const b = base(hint[i]);
+    for (let k = 0; k < b.length; k++) { norm += b[k]; map.push(i); }
+  }
+  const parts = answer.split(',').map(a => base(a.trim())).filter(a => a.length > 0);
+  // Masque aussi chaque mot de la réponse (3 lettres et plus) absent de la consigne.
+  const shown = base(prompt);
+  for (const w of parts.join(' ').split(/[^a-z0-9']+/)) {
+    if (w.length >= 3 && !new RegExp(`(^|[^a-z0-9])${w}($|[^a-z0-9])`).test(shown)) parts.push(w);
+  }
+  parts.sort((a, b) => b.length - a.length);
+  const hide = new Array(hint.length).fill(false);
+  for (const part of parts) {
+    const esc = part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp(`(^|[^a-z0-9])(${esc})(?=$|[^a-z0-9])`, 'g');
+    let m: RegExpExecArray | null;
+    while ((m = re.exec(norm)) !== null) {
+      const start = m.index + m[1].length, end = start + m[2].length;
+      for (let j = start; j < end; j++) hide[map[j]] = true;
+      if (m[0].length === 0) re.lastIndex++;
+    }
+  }
+  let out = '';
+  for (let i = 0; i < hint.length; i++) {
+    if (hide[i]) { if (i === 0 || !hide[i - 1]) out += '…'; }
+    else out += hint[i];
+  }
+  return out;
+}
+
 export default function GrammarDrill({ title, note, visual, drills, onClose, language = 'fr', onAnswer, quizId }: Props) {
   const [drillIndex, setDrillIndex] = useState(0);
   const [subIndex, setSubIndex] = useState(0);      // which blank we're on
@@ -329,6 +367,13 @@ export default function GrammarDrill({ title, note, visual, drills, onClose, lan
           </p>
         </div>
 
+        {/* Indice (sans la réponse) */}
+        {getText(currentDrill.hint) && !feedback && (
+          <p style={{ color: '#94a3b8', fontSize: '15px', margin: '0 0 8px' }}>
+            💡 {maskHint(getText(currentDrill.hint), currentExpected, currentDrill.prompt)}
+          </p>
+        )}
+
         {/* Input */}
         <input
           ref={inputRef}
@@ -336,7 +381,7 @@ export default function GrammarDrill({ title, note, visual, drills, onClose, lan
           value={userAnswer}
           onChange={e => setUserAnswer(e.target.value)}
           onKeyDown={handleKey}
-          placeholder={getText(currentDrill.hint) || t.placeholder}
+          placeholder={t.placeholder}
           disabled={feedback !== null}
           style={{
             width: '100%', padding: '18px 20px', borderRadius: '14px',
@@ -360,6 +405,9 @@ export default function GrammarDrill({ title, note, visual, drills, onClose, lan
               <p style={{ color: '#e2e8f0', margin: '0 0 10px', fontSize: '15px' }}>
                 {t.goodAnswer} : <strong style={{ color: '#4ade80' }}>{currentExpected}</strong>
               </p>
+            )}
+            {getText(currentDrill.hint) && (
+              <p style={{ color: '#cbd5e1', margin: '0 0 10px', fontSize: '14px' }}>💡 {getText(currentDrill.hint)}</p>
             )}
             <button onClick={() => speak(getFullSentence())}
               style={{ background: '#1e293b', border: '1px solid #334155', borderRadius: '10px', padding: '8px 14px', color: '#94a3b8', fontSize: '14px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '6px' }}>
