@@ -36,7 +36,7 @@ type Props = {
 
 // Cache la réponse dans l'indice : l'indice dit quel cas / quelle règle, pas la réponse.
 // Comparaison sans accents ni majuscules ; on remplace dans le texte d'origine.
-function maskHint(hint: string, answer: string): string {
+function maskHint(hint: string, answer: string, prompt = ''): string {
   if (!hint || !answer) return hint;
   const base = (c: string) => c.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[\u2019`´]/g, "'");
   let norm = '';
@@ -45,8 +45,13 @@ function maskHint(hint: string, answer: string): string {
     const b = base(hint[i]);
     for (let k = 0; k < b.length; k++) { norm += b[k]; map.push(i); }
   }
-  const parts = answer.split(',').map(a => base(a.trim())).filter(a => a.length > 0)
-    .sort((a, b) => b.length - a.length);
+  const parts = answer.split(',').map(a => base(a.trim())).filter(a => a.length > 0);
+  // Masque aussi chaque mot de la réponse (3 lettres et plus) absent de la consigne.
+  const shown = base(prompt);
+  for (const w of parts.join(' ').split(/[^a-z0-9']+/)) {
+    if (w.length >= 3 && !new RegExp(`(^|[^a-z0-9])${w}($|[^a-z0-9])`).test(shown)) parts.push(w);
+  }
+  parts.sort((a, b) => b.length - a.length);
   const hide = new Array(hint.length).fill(false);
   for (const part of parts) {
     const esc = part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -365,7 +370,7 @@ export default function GrammarDrill({ title, note, visual, drills, onClose, lan
         {/* Indice (sans la réponse) */}
         {getText(currentDrill.hint) && !feedback && (
           <p style={{ color: '#94a3b8', fontSize: '15px', margin: '0 0 8px' }}>
-            💡 {maskHint(getText(currentDrill.hint), currentExpected)}
+            💡 {maskHint(getText(currentDrill.hint), currentExpected, currentDrill.prompt)}
           </p>
         )}
 
