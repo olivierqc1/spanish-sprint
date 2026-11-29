@@ -10,7 +10,7 @@ import { recordTopicScore, getAllTopicScores } from '@/data/topicProgress';
 
 type Props = {
   points: GrammarPoint[];
-  initialLevel: "A1" | "A2" | "B1";
+  initialLevel: "A1" | "A2" | "B1" | "ALL";
   language: 'fr' | 'en';
 };
 
@@ -63,11 +63,10 @@ export default function GrammarExplorer({ points, initialLevel, language }: Prop
 
   const filtered = useMemo(() => {
     return points.filter(p => {
-      const isCatalanPoint = p.id.startsWith('cat_');
-      if (targetLanguage === 'catalan' && !isCatalanPoint) return false;
-      if (targetLanguage === 'spanish' && isCatalanPoint) return false;
-
-      if (p.level.includes('-')) {
+      // Le filtre de langue est fait par la page (Toutes / Català / Español).
+      if (initialLevel === 'ALL') {
+        // tous niveaux : pas de filtre
+      } else if (p.level.includes('-')) {
         const [min, max] = p.level.split('-');
         if (!(min <= initialLevel || max >= initialLevel)) return false;
       } else {
@@ -81,7 +80,7 @@ export default function GrammarExplorer({ points, initialLevel, language }: Prop
       }
       return true;
     });
-  }, [points, initialLevel, targetLanguage, search, language]);
+  }, [points, initialLevel, search, language]);
 
   const loadQuiz = async (point: GrammarPoint) => {
     setLoading(true);
@@ -137,7 +136,7 @@ export default function GrammarExplorer({ points, initialLevel, language }: Prop
     fr: {
       eyebrow: targetLanguage === 'catalan' ? 'GRAMÀTICA CATALANA' : 'GRAMMAIRE',
       heading: targetLanguage === 'catalan' ? 'Catalan' : 'Espagnol',
-      sub: (n: number) => `${n} point${n > 1 ? 's' : ''} · niveau ${initialLevel}`,
+      sub: (n: number) => `${n} point${n > 1 ? 's' : ''} · ${initialLevel === 'ALL' ? 'tous niveaux' : 'niveau ' + initialLevel}`,
       placeholder: 'Rechercher un point…',
       noResult: 'Rien ne correspond à',
       loading: 'Chargement…',
@@ -147,7 +146,7 @@ export default function GrammarExplorer({ points, initialLevel, language }: Prop
     en: {
       eyebrow: targetLanguage === 'catalan' ? 'CATALAN GRAMMAR' : 'GRAMMAR',
       heading: targetLanguage === 'catalan' ? 'Catalan' : 'Spanish',
-      sub: (n: number) => `${n} point${n > 1 ? 's' : ''} · level ${initialLevel}`,
+      sub: (n: number) => `${n} point${n > 1 ? 's' : ''} · ${initialLevel === 'ALL' ? 'all levels' : 'level ' + initialLevel}`,
       placeholder: 'Search a point…',
       noResult: 'Nothing matches',
       loading: 'Loading…',
