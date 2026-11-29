@@ -112,7 +112,13 @@ export default function GrammarDrill({ title, note, visual, drills, onClose, lan
 
   const checkAnswer = () => {
     if (!userAnswer.trim()) return;
-    const correct = normalize(userAnswer) === normalize(currentExpected);
+    // Exercices « mot → forme » (sans ___) : l'article n'est pas exigé
+    // (« professora » = « la professora »), sauf là où l'article est le sujet.
+    const stripArticle = (s: string) => s.replace(/^(el|la|els|les|l'|un|una|uns|unes|lo|los|las)\s*/, '').trim();
+    const articleIsTopic = /apostrof|article/.test(quizId || '');
+    const u = normalize(userAnswer), ex = normalize(currentExpected);
+    const correct = u === ex || (!currentDrill.prompt.includes('___') && !articleIsTopic
+      && stripArticle(u) !== '' && stripArticle(u) === stripArticle(ex));
     setFeedback(correct ? "correct" : "incorrect");
     if (!correct) setWrongAnswer(userAnswer);
     setTotalAnswered(n => n + 1);

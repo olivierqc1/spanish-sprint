@@ -123,8 +123,9 @@
       "answer": "Ils"
     },
     {
-      "prompt": "Je m'appelle (devant voyelle) → m'___ ou em ___?",
-      "answer": "Em dic"
+      "prompt": "Je m'appelle Olivier → ___ Olivier.",
+      "answer": "em dic",
+      "hint": "dir-se : em dic (jamais m'dic, car dic commence par une consonne)"
     },
     {
       "prompt": "Il se lève (aixecar-se, devant voyelle) → es ou s'?",
