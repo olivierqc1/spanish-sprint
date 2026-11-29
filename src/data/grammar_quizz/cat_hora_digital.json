@@ -1,0 +1,249 @@
+{
+  "id": "cat_hora_digital",
+  "note": {
+    "fr": "🕐 DE L'HEURE NUMÉRIQUE AUX QUARTS\n\nLe truc : on compte les quarts VERS l'heure suivante.\n- 3:15 → És un quart de quatre\n- 3:30 → Són dos quarts de quatre\n- 3:45 → Són tres quarts de quatre\n- 3:00 → Són les tres (en punt)\n\nÉs ou Són ?\n- És la una, És un quart de…\n- Són les cinc, Són dos quarts / tres quarts de…\n\nDevant une voyelle : d'una, d'onze.\n\nAutre système (plus simple) : Són les quatre i deu (4:10), Són les cinc menys deu (4:50).\n\nMoment de la journée : del matí, del migdia, de la tarda, del vespre, de la nit.",
+    "en": "Digital time to Catalan quarters: count quarters toward the NEXT hour (3:30 → dos quarts de quatre). Also i / menys, and times of day."
+  },
+  "drills": [
+    {
+      "prompt": "1:00 → ___ la una.",
+      "answer": "és",
+      "hint": {
+        "fr": "1 h = seul cas au singulier : És la una",
+        "en": "1 h = seul cas au singulier : És la una"
+      }
+    },
+    {
+      "prompt": "5:00 → ___ les cinc.",
+      "answer": "són",
+      "hint": {
+        "fr": "toutes les autres heures : Són les…",
+        "en": "toutes les autres heures : Són les…"
+      }
+    },
+    {
+      "prompt": "3:15 → ___ un quart de quatre.",
+      "answer": "és",
+      "hint": {
+        "fr": "un quart = singulier → És",
+        "en": "un quart = singulier → És"
+      }
+    },
+    {
+      "prompt": "3:15 → És ___ de quatre.",
+      "answer": "un quart",
+      "hint": {
+        "fr": "15 min = un quart de l'heure SUIVANTE",
+        "en": "15 min = un quart de l'heure SUIVANTE"
+      }
+    },
+    {
+      "prompt": "3:30 → Són ___ de quatre.",
+      "answer": "dos quarts",
+      "hint": {
+        "fr": "30 min = dos quarts de l'heure suivante",
+        "en": "30 min = dos quarts de l'heure suivante"
+      }
+    },
+    {
+      "prompt": "3:45 → Són ___ de quatre.",
+      "answer": "tres quarts",
+      "hint": {
+        "fr": "45 min = tres quarts de l'heure suivante",
+        "en": "45 min = tres quarts de l'heure suivante"
+      }
+    },
+    {
+      "prompt": "7:30 → Són dos quarts ___.",
+      "answer": "de vuit",
+      "hint": {
+        "fr": "7:30 → on compte vers 8 : de vuit",
+        "en": "7:30 → on compte vers 8 : de vuit"
+      }
+    },
+    {
+      "prompt": "10:15 → És un quart ___.",
+      "answer": "d'onze",
+      "hint": {
+        "fr": "devant une voyelle : d'onze",
+        "en": "devant une voyelle : d'onze"
+      }
+    },
+    {
+      "prompt": "12:15 → És un quart ___.",
+      "answer": "d'una",
+      "hint": {
+        "fr": "12:15 → vers 1 h : d'una",
+        "en": "12:15 → vers 1 h : d'una"
+      }
+    },
+    {
+      "prompt": "12:45 → Són tres quarts ___.",
+      "answer": "d'una",
+      "hint": {
+        "fr": "12:45 → vers 1 h : d'una",
+        "en": "12:45 → vers 1 h : d'una"
+      }
+    },
+    {
+      "prompt": "8:45 → Són tres quarts ___.",
+      "answer": "de nou",
+      "hint": {
+        "fr": "8:45 → vers 9 h",
+        "en": "8:45 → vers 9 h"
+      }
+    },
+    {
+      "prompt": "5:30 → Són dos quarts ___.",
+      "answer": "de sis",
+      "hint": {
+        "fr": "5:30 → vers 6 h",
+        "en": "5:30 → vers 6 h"
+      }
+    },
+    {
+      "prompt": "10:30 → Són dos quarts ___.",
+      "answer": "d'onze",
+      "hint": {
+        "fr": "devant une voyelle : d'onze",
+        "en": "devant une voyelle : d'onze"
+      }
+    },
+    {
+      "prompt": "1:15 → És un quart ___.",
+      "answer": "de dues",
+      "hint": {
+        "fr": "1:15 → vers 2 h : de dues (féminin, car « les hores »)",
+        "en": "1:15 → vers 2 h : de dues (féminin, car « les hores »)"
+      }
+    },
+    {
+      "prompt": "11:45 → Són tres quarts ___.",
+      "answer": "de dotze",
+      "hint": {
+        "fr": "11:45 → vers 12 h",
+        "en": "11:45 → vers 12 h"
+      }
+    },
+    {
+      "prompt": "6:15 → És un quart ___.",
+      "answer": "de set",
+      "hint": {
+        "fr": "6:15 → vers 7 h",
+        "en": "6:15 → vers 7 h"
+      }
+    },
+    {
+      "prompt": "4:10 → Són les quatre ___ deu.",
+      "answer": "i",
+      "hint": {
+        "fr": "système i / menys : i = et (après l'heure)",
+        "en": "système i / menys : i = et (après l'heure)"
+      }
+    },
+    {
+      "prompt": "4:50 → Són les cinc ___ deu.",
+      "answer": "menys",
+      "hint": {
+        "fr": "menys = moins (avant l'heure suivante)",
+        "en": "menys = moins (avant l'heure suivante)"
+      }
+    },
+    {
+      "prompt": "1:20 → És la una ___ vint.",
+      "answer": "i",
+      "hint": {
+        "fr": "i = et",
+        "en": "i = et"
+      }
+    },
+    {
+      "prompt": "8:55 → Són les nou menys ___.",
+      "answer": "cinc",
+      "hint": {
+        "fr": "8:55 = 9 h moins 5",
+        "en": "8:55 = 9 h moins 5"
+      }
+    },
+    {
+      "prompt": "2:05 → Són les dues i ___.",
+      "answer": "cinc",
+      "hint": {
+        "fr": "2:05 = deux heures et cinq",
+        "en": "2:05 = deux heures et cinq"
+      }
+    },
+    {
+      "prompt": "9:00 du matin → Són les nou ___.",
+      "answer": "del matí",
+      "hint": {
+        "fr": "matin → del matí",
+        "en": "matin → del matí"
+      }
+    },
+    {
+      "prompt": "16:00 → Són les quatre ___.",
+      "answer": "de la tarda",
+      "hint": {
+        "fr": "après-midi → de la tarda",
+        "en": "après-midi → de la tarda"
+      }
+    },
+    {
+      "prompt": "21:00 → Són les nou ___.",
+      "answer": "del vespre",
+      "hint": {
+        "fr": "début de soirée → del vespre",
+        "en": "début de soirée → del vespre"
+      }
+    },
+    {
+      "prompt": "23:00 → Són les onze ___.",
+      "answer": "de la nit",
+      "hint": {
+        "fr": "tard le soir → de la nit",
+        "en": "tard le soir → de la nit"
+      }
+    },
+    {
+      "prompt": "3:00 pile → Són les tres ___.",
+      "answer": "en punt",
+      "hint": {
+        "fr": "pile = en punt",
+        "en": "pile = en punt"
+      }
+    },
+    {
+      "prompt": "Quelle heure est-il ? → ___ hora és?",
+      "answer": "quina",
+      "hint": {
+        "fr": "Quina hora és?",
+        "en": "Quina hora és?"
+      }
+    },
+    {
+      "prompt": "À quelle heure ? → A ___ hora comença?",
+      "answer": "quina",
+      "hint": {
+        "fr": "A quina hora…?",
+        "en": "A quina hora…?"
+      }
+    },
+    {
+      "prompt": "Vers 8 h → Arribaré ___ les vuit.",
+      "answer": "cap a",
+      "hint": {
+        "fr": "vers = cap a",
+        "en": "vers = cap a"
+      }
+    },
+    {
+      "prompt": "Il est presque 9 h → Són ___ les nou.",
+      "answer": "gairebé",
+      "hint": {
+        "fr": "presque = gairebé",
+        "en": "presque = gairebé"
+      }
+    }
+  ]
+}

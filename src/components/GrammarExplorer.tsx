@@ -90,8 +90,20 @@ export default function GrammarExplorer({ points, initialLevel, language }: Prop
     try {
       const data = await import(`@/data/grammar_quizz/${point.id}.json`);
       setQuizData(data.default || data);
+      try { sessionStorage.removeItem(`ss-reload-${point.id}`); } catch {}
     } catch (error) {
       console.error('Error loading quiz:', error);
+      // Après un nouveau déploiement, la page encore ouverte cherche des fichiers
+      // de l'ancienne version : on recharge une fois en rouvrant le même exercice.
+      const msg = String((error as Error)?.message || error);
+      const key = `ss-reload-${point.id}`;
+      if (/chunk|loading|fetch|import/i.test(msg) && typeof window !== 'undefined' && !sessionStorage.getItem(key)) {
+        sessionStorage.setItem(key, '1');
+        const url = new URL(window.location.href);
+        url.searchParams.set('point', point.id);
+        window.location.replace(url.toString());
+        return;
+      }
       setQuizData(null);
     } finally {
       setLoading(false);
