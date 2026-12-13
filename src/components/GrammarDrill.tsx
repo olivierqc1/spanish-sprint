@@ -12,6 +12,8 @@ type Drill = {
   srsId?: string;
   // Petite étiquette affichée au-dessus de la phrase (ex. le nom de la leçon en mode Repàs espaiat).
   label?: string;
+  // Autres réponses acceptées (synonymes), pour les exercices à un seul blanc.
+  accept?: string[];
 };
 
 type Visual = {
@@ -155,7 +157,8 @@ export default function GrammarDrill({ title, note, visual, drills, onClose, lan
     const stripArticle = (s: string) => s.replace(/^(el|la|els|les|l'|un|una|uns|unes|lo|los|las)\s*/, '').trim();
     const articleIsTopic = /apostrof|article/.test(quizId || '');
     const u = normalize(userAnswer), ex = normalize(currentExpected);
-    const correct = u === ex || (!currentDrill.prompt.includes('___') && !articleIsTopic
+    const alts = !isMulti ? (currentDrill.accept ?? []).map(normalize) : [];
+    const correct = u === ex || alts.includes(u) || (!currentDrill.prompt.includes('___') && !articleIsTopic
       && stripArticle(u) !== '' && stripArticle(u) === stripArticle(ex));
     setFeedback(correct ? "correct" : "incorrect");
     if (!correct) setWrongAnswer(userAnswer);

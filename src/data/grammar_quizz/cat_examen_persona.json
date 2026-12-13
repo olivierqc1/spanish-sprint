@@ -102,7 +102,10 @@
     {
       "prompt": "Il est un peu gros → És una mica ___.",
       "answer": "gras",
-      "hint": "gras / grassa = gros(se)"
+      "hint": "gras / grassa = gros(se)",
+      "accept": [
+        "grassó"
+      ]
     },
     {
       "prompt": "Elle est mince → És ___.",
@@ -132,12 +135,19 @@
     {
       "prompt": "Il porte des baskets blanches → Porta unes ___ blanques.",
       "answer": "bambes",
-      "hint": "les bambes = les baskets"
+      "hint": "les bambes = les baskets",
+      "accept": [
+        "vambes",
+        "sabatilles"
+      ]
     },
     {
       "prompt": "Il porte un jean → Porta uns ___.",
       "answer": "texans",
-      "hint": "uns texans = un jean"
+      "hint": "uns texans = un jean",
+      "accept": [
+        "vaquers"
+      ]
     },
     {
       "prompt": "Il porte un costume et une cravate → Porta un vestit i una ___.",

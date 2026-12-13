@@ -9,9 +9,12 @@
       "prompt": "👴\nÉs un home ___.",
       "answer": "gran",
       "hint": {
-        "fr": "âge (poli)",
-        "en": "âge (poli)"
-      }
+        "fr": "âge",
+        "en": "âge"
+      },
+      "accept": [
+        "vell"
+      ]
     },
     {
       "prompt": "👶\nÉs un ___.",
@@ -19,7 +22,10 @@
       "hint": {
         "fr": "1 mot",
         "en": "1 mot"
-      }
+      },
+      "accept": [
+        "bebè"
+      ]
     },
     {
       "prompt": "👨‍🦲\nNo té cabells: és ___.",
@@ -67,7 +73,10 @@
       "hint": {
         "fr": "couleur",
         "en": "couleur"
-      }
+      },
+      "accept": [
+        "grisos"
+      ]
     },
     {
       "prompt": "🤓\n___ ulleres.",
@@ -91,7 +100,10 @@
       "hint": {
         "fr": "1 mot",
         "en": "1 mot"
-      }
+      },
+      "accept": [
+        "emprenyat"
+      ]
     },
     {
       "prompt": "😴\nTé ___.",
@@ -115,7 +127,10 @@
       "hint": {
         "fr": "métier",
         "en": "métier"
-      }
+      },
+      "accept": [
+        "doctor"
+      ]
     },
     {
       "prompt": "👩‍🍳\nÉs ___.",
