@@ -157,7 +157,10 @@
     {
       "prompt": "Je me lève tôt → Em llevo ___.",
       "answer": "d'hora",
-      "hint": "d'hora = tôt"
+      "hint": "d'hora = tôt",
+      "accept": [
+        "aviat"
+      ]
     },
     {
       "prompt": "Je sors du travail à 17 h → Surto de la feina a les ___.",

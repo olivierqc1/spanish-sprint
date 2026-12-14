@@ -92,7 +92,10 @@
     {
       "prompt": "Il pousse un chariot → Empeny un ___.",
       "answer": "carro",
-      "hint": "el carro = le chariot"
+      "hint": "el carro = le chariot",
+      "accept": [
+        "carretó"
+      ]
     },
     {
       "prompt": "Elle porte un sac → Porta una ___.",

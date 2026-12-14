@@ -59,7 +59,10 @@
       "hint": {
         "fr": "1 mot",
         "en": "1 mot"
-      }
+      },
+      "accept": [
+        "núvol"
+      ]
     },
     {
       "prompt": "👨‍🍳 🍳\nL'home està ___. (cuinar)",
@@ -187,7 +190,10 @@
       "hint": {
         "fr": "position",
         "en": "position"
-      }
+      },
+      "accept": [
+        "dempeus"
+      ]
     },
     {
       "prompt": "🥳\nTothom està molt ___.",
@@ -195,7 +201,10 @@
       "hint": {
         "fr": "1 mot",
         "en": "1 mot"
-      }
+      },
+      "accept": [
+        "feliç"
+      ]
     },
     {
       "prompt": "😟 ⏰\nEl noi està ___ perquè fa tard.",
